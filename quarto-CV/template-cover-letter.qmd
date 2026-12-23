@@ -1,37 +1,52 @@
 ---
 format:
-  modern2-cover-letter-pdf: default
+  modern2-cover-letter-pdf:
+    keep-tex: true
+    linkcolor: blue
+
 author: Elliot Gould
 date: today
 date-format: long
 
-
 cvfont: raleway #texlive fonts like raleway,fetamont,gillius,comfortaa
-cvcolor: 
+cvcolor:
   main: "005487"
   accent: "385438"
-  
+
 title: Cover Letter
-sub-title: 'Application as "Future Fire Analyst"'
+sub-title: 'Application for "Research Associate: Data Scientist in Ecosystem Science"'
 
 contact:
-  street: 12 St Johns Court
-  zip: "Reservoir, 3073"
+  street: "20/947 Mt. Alexander Road"
+  zip: "Essendon, Victoria"
+  city: "3043"
   phone: "+61 406 680 382"
   mail: elliot.gould@unimelb.edu.au
-  
-organization: 
-  contact-person: Hamish Clarke
-  department: School of Agriculture, Food and Ecosystem Sciences
-  faculty: Faculty of Science
-  institution: University of Melbourne
-  mail: hamish.clarke@unimelb.edu.au
-  
-    
+
+organization:
+  contact-person: Dr. Jose Ferrer Paris
+  department: "School of Biological, Earth & Environmental Sciences"
+  institution: University of New South Wales
+  mail: j.ferrer@unsw.edu.au
 ---
 
-Dear Hamish,
+Dear Dr. Ferrer-Paris,
+I am writing to apply for the position of Research Associate — Data Scientist in Ecosystem Science (Position No. 00249546) at the UNSW Centre for Ecosystem Science. I am an ecologist and data scientist with a recently completed PhD at the intersection of ecological modelling, reproducible workflow development, and open science, and I am excited by the opportunity to contribute to the ARDC-funded Ecosystem Indicator Workflows project.
 
+The project's core challenge resonates directly with my own research: indicator development is currently hindered by fragmented analytical methods, limited scalability, and a lack of accessible, reproducible tools. Addressing this requires ecological expertise, statistical rigour, and a genuine commitment to FAIR principles, software engineering best practices, and community building, all of which sit at the heart of my research programme and professional practice.
+
+My PhD thesis, "Navigating Analytical Crossroads: Charting a course for open, reliable and transparent modelling in ecology and conservation," examined how analytical decisions shape the reliability of ecological research and developed practical open-science tools for improving modelling transparency in applied ecology and conservation. This included building end-to-end reproducible pipelines, developing open-source software packages, and designing a Quarto-based adaptive preregistration template for direct use by ecological modellers. This experience maps closely onto the project's aim of providing a modular, fit-for-purpose toolbox of workflows embedding FAIR principles.
+
+My applied ecological experience is equally relevant. Through collaboration with researchers at the Arthur Rylah Institute (Department of Energy, Environment and Climate Action, DEECA), I supported the development of statistical and predictive models quantifying riparian vegetation responses to environmental flow events and regimes, requiring data harmonisation across heterogeneous datasets and communication of outputs to practitioner audiences. Through the National Environmental Science Program Threatened Species Recovery Hub, I contributed to building and validating state-and-transition models for threatened woodland ecosystems, including developing Shiny applications and technical reports for conservation managers.
+
+On the data science and software engineering side, I bring experience with the full reproducible research stack: targets-based pipeline management, R package development (including `aggreCAT`, published on CRAN), Docker containerisation, CI/CD via GitHub Actions, PostgreSQL database management, and web API integration. These skills were applied in production contexts within the [repliCATS](https://replicats.research.unimelb.edu.au/)/[SCORE](https://www.darpa.mil/research/programs/systematizing-confidence-in-open-research-and-evidence) Program, where I led a small data analysis sub-team across a large international collaboration. This makes the Ecosystem Indicator Workflows project's distributed partnership between UNSW, James Cook University, QCIF Digital Research, the Melbourne Biodiversity Institute, and QUT's Centre for Environment and Society familiar and appealing territory.
+
+I am also deeply committed to building a strong community of practice within ecology. As a founding member and former Secretary/Treasurer of [SORTEE](http://sortee.org/) (Society for Open Reliable Transparent Ecology and Evolution), a regular contributor to open-source software, and a leader of coding club sessions within my lab group, I have consistently worked to build capacity in reproducible and open research practice, including delivering workshops on reproducible workflows in R, Git and GitHub, and preregistration at multiple institutions internationally.
+
+I believe my combination of ecological domain knowledge, data science and software engineering skills, and commitment to open and reproducible research makes me a strong fit for this role, and I would welcome the opportunity to discuss my application further.
+
+Thank you for your consideration.
 
 Kind regards,
+
 Elliot.
